@@ -1,4 +1,5 @@
-Welcome to the # wromox-core
+# wromox-core
+### Welcome to the wromox core plugins wordpress by wromox theme woocommerce
 
 ## Wromo Core Plugins wordpress - needed for Wromox theme to work properly
 
